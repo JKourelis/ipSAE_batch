@@ -257,9 +257,10 @@ fig.savefig('ribbon.png', dpi=150)
 If you use this tool, please cite:
 
 ```
-Kourelis (2025). ipSAE_batch: Multi-backend batch processing
-for protein interface analysis. https://github.com/JKourelis/ipSAE_batch
-[Manuscript in preparation]
+Kourelis, J., Bentham, A., & Bozkurt, T. (2026). Computational biology
+for plant immunity: from structure prediction and protein–protein
+interactions to bioengineered disease resistance. New Phytologist.
+https://doi.org/10.1111/nph.71772
 
 Dunbrack, R. L. (2025). ipSAE: A score for confident satisfactory
 protein-protein interactions predicted by AlphaFold2 and AlphaFold3.
